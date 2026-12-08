@@ -28,8 +28,8 @@
 
 <div align="center">
 
-<img height="165" alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=AdityaTq&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img height="165" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaTq&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img height="165" alt="GitHub Stats" src="https://github-readme-stats.shion.dev/api?username=AdityaTq&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<img height="165" alt="Top Languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=AdityaTq&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
 <br/>
 
