@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/banner.gif" width="100%" alt="Maskot chibi berjubah biru menyapa di bawah bulan purnama dan gerbang torii, kelopak sakura berjatuhan">
+<img src="assets/banner.gif" width="100%" alt="Dua maskot chibi, samurai berjubah biru dan Huli si rubah berekor sembilan, di bawah bulan purnama dan gerbang torii dengan kelopak sakura berjatuhan">
 
 <h1>Hi, I'm Aditya! 👋</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F2A93B&center=true&vCenter=true&width=500&lines=Data+Science+Student+%40+ITERA;Learning+from+data%2C+one+project+at+a+time" alt="Data Science Student @ ITERA ·  Learning from data, one project at a time ">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F2A93B&center=true&vCenter=true&width=640&lines=Data+Science+Student+%40+ITERA;Learning+from+data%2C+one+project+at+a+time" alt="Data Science Student @ ITERA · Learning from data, one project at a time">
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -12,7 +12,7 @@
 
 <table align="center">
 <tr>
-<td valign="middle">
+<td>
 
 ## 🚀 About Me
 
@@ -20,9 +20,10 @@
 - 🔍 Interested in data analysis, visualization, and machine learning
 - 🌱 Currently learning and building data projects
 
-</td>
-<td width="210" align="center" valign="middle">
-  <img src="assets/mascot/slash.gif" width="200" alt="Maskot menebas dengan katana">
+<p align="center">
+  <img src="assets/huli/duo-action.gif" width="360" alt="Dua maskot beraksi: samurai chibi menebas dengan katana, sementara Huli si rubah merapal api dari jimat dan membuka kipas">
+</p>
+
 </td>
 </tr>
 </table>
@@ -52,7 +53,15 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<img src="assets/mascot/sleep.gif" width="170" alt="Maskot tertidur dengan lambang zzz, sesekali terbangun kaget">
+## 📬 Contact
+
+<a href="https://www.linkedin.com/in/aditya-taufiqurrohman-id/"><img src="assets/contact/linkedin.svg" height="44" alt="LinkedIn Aditya Taufiqurrohman"></a>
+<a href="https://www.instagram.com/adityatfq/"><img src="assets/contact/instagram.svg" height="44" alt="Instagram @adityatfq"></a>
+<a href="mailto:adityatafiq.dev@gmail.com"><img src="assets/contact/email.svg" height="44" alt="Email adityatafiq.dev@gmail.com"></a>
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<img src="assets/huli/duo-rest.gif" width="340" alt="Samurai chibi tertidur dengan lambang zzz, sesekali terbangun kaget, sementara Huli si rubah menyeruput teh">
 
 <sub>Thanks for stopping by ✦ see you in the next repository</sub>
 

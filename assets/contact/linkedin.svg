@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="44" viewBox="0 0 140 44" role="img" aria-label="LinkedIn">
+  <rect x="1" y="1" width="138" height="42" rx="11" fill="#1b1d4a" stroke="#3a3d7a" stroke-width="1.5"/>
+  <rect x="1" y="1" width="138" height="42" rx="11" fill="none" stroke="#b3263a" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="26 400">
+    <animate attributeName="stroke-dashoffset" from="0" to="-426" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <g transform="translate(16 10)"><rect x="0" y="0" width="24" height="24" rx="5" fill="#f2a93b"/><text x="12" y="18.2" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="800" fill="#1b1d4a">in</text></g>
+  <text x="50" y="27.6" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="15.5" font-weight="600" fill="#f3e9d2">LinkedIn</text>
+</svg>
