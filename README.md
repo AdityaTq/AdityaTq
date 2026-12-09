@@ -1,12 +1,18 @@
 <div align="center">
 
-<img src="./assets/banner.svg" width="100%" alt="Banner Aditya" />
+<img src="assets/banner.gif" width="100%" alt="Maskot chibi berjubah biru menyapa di bawah bulan purnama dan gerbang torii, kelopak sakura berjatuhan">
 
-# Hi, I'm Aditya! 👋
+<h1>Hi, I'm Aditya! 👋</h1>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=70A5FD&center=true&vCenter=true&width=500&lines=Data+Science+Student+%40+ITERA;Learning+from+data%2C+one+project+at+a+time)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F2A93B&center=true&vCenter=true&width=500&lines=Data+Science+Student+%40+ITERA;Learning+from+data%2C+one+project+at+a+time" alt="Data Science Student @ ITERA · Learning from data, one project at a time">
+
+<img src="assets/divider.svg" width="100%" alt="">
 
 </div>
+
+<table align="center">
+<tr>
+<td valign="middle">
 
 ## 🚀 About Me
 
@@ -14,25 +20,40 @@
 - 🔍 Interested in data analysis, visualization, and machine learning
 - 🌱 Currently learning and building data projects
 
-## 🛠️ Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-## 📊 GitHub Statistics
+</td>
+<td width="210" align="center" valign="middle">
+  <img src="assets/mascot/slash.gif" width="200" alt="Maskot menebas dengan katana">
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-<img height="165" alt="GitHub Stats" src="https://github-readme-stats.shion.dev/api?username=AdityaTq&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img height="165" alt="Top Languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=AdityaTq&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+<img src="assets/divider.svg" width="100%" alt="">
 
-<br/>
+## 🛠️ Tech Stack
 
-<img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=AdityaTq&theme=tokyonight&hide_border=true" />
+<img src="https://img.shields.io/badge/Python-1b1d4a?style=for-the-badge&logo=python&logoColor=f2a93b" alt="Python">
+<img src="https://img.shields.io/badge/Pandas-1b1d4a?style=for-the-badge&logo=pandas&logoColor=f2a93b" alt="Pandas">
+<img src="https://img.shields.io/badge/NumPy-1b1d4a?style=for-the-badge&logo=numpy&logoColor=f2a93b" alt="NumPy">
+<img src="https://img.shields.io/badge/scikit--learn-1b1d4a?style=for-the-badge&logo=scikitlearn&logoColor=f2a93b" alt="scikit-learn">
+<img src="https://img.shields.io/badge/Jupyter-1b1d4a?style=for-the-badge&logo=jupyter&logoColor=f2a93b" alt="Jupyter">
+<img src="https://img.shields.io/badge/MySQL-1b1d4a?style=for-the-badge&logo=mysql&logoColor=f2a93b" alt="MySQL">
+<img src="https://img.shields.io/badge/Git-1b1d4a?style=for-the-badge&logo=git&logoColor=f2a93b" alt="Git">
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+## 📊 GitHub Statistics
+
+<img src="https://github-readme-stats.shion.dev/api?username=AdityaTq&show_icons=true&hide_border=false&bg_color=0d1020&title_color=f2a93b&text_color=f3e9d2&icon_color=b3263a&ring_color=b3263a&border_color=2a2d5a&rank_icon=github" width="400" alt="GitHub Stats">
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=AdityaTq&layout=compact&langs_count=8&hide_border=false&bg_color=0d1020&title_color=f2a93b&text_color=f3e9d2&border_color=2a2d5a" width="240" alt="Top Languages">
+
+<img src="https://streak-stats.demolab.com?user=AdityaTq&hide_border=false&background=0d1020&border=2a2d5a&ring=f2a93b&fire=b3263a&currStreakNum=f3e9d2&sideNums=f3e9d2&currStreakLabel=f2a93b&sideLabels=f3e9d2&dates=9aa0c4" width="440" alt="GitHub Streak">
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<img src="assets/mascot/sleep.gif" width="170" alt="Maskot tertidur dengan lambang zzz, sesekali terbangun kaget">
+
+<sub>Thanks for stopping by ✦ see you in the next repository</sub>
 
 </div>
