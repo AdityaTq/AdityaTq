@@ -4,7 +4,7 @@
 
 <h1>Hi, I'm Aditya! 👋</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F2A93B&center=true&vCenter=true&width=500&lines=Data+Science+Student+%40+ITERA;Learning+from+data%2C+one+project+at+a+time" alt="Data Science Student @ ITERA · Learning from data, one project at a time">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F2A93B&center=true&vCenter=true&width=500&lines=Data+Science+Student+%40+ITERA;Learning+from+data%2C+one+project+at+a+time" alt="Data Science Student @ ITERA ·  Learning from data, one project at a time ">
 
 <img src="assets/divider.svg" width="100%" alt="">
 
