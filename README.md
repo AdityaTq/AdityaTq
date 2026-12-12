@@ -56,8 +56,8 @@
 ## 📬 Contact
 
 <a href="https://www.linkedin.com/in/aditya-taufiqurrohman-id/"><img src="assets/contact/linkedin.svg" height="44" alt="LinkedIn Aditya Taufiqurrohman"></a>
-<a href="https://www.instagram.com/adityatfq/"><img src="assets/contact/instagram.svg" height="44" alt="Instagram @adityatfq"></a>
 <a href="mailto:adityatafiq.dev@gmail.com"><img src="assets/contact/email.svg" height="44" alt="Email adityatafiq.dev@gmail.com"></a>
+<a href="https://www.instagram.com/adityatfq/"><img src="assets/contact/instagram.svg" height="44" alt="Instagram @adityatfq"></a>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
