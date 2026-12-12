@@ -37,6 +37,7 @@
 <img src="https://img.shields.io/badge/Python-1b1d4a?style=for-the-badge&logo=python&logoColor=f2a93b" alt="Python">
 <img src="https://img.shields.io/badge/Pandas-1b1d4a?style=for-the-badge&logo=pandas&logoColor=f2a93b" alt="Pandas">
 <img src="https://img.shields.io/badge/NumPy-1b1d4a?style=for-the-badge&logo=numpy&logoColor=f2a93b" alt="NumPy">
+<img src="https://img.shields.io/badge/R-1b1d4a?style=flat-square&logo=r&logoColor=f2a93b" alt="R">
 <img src="https://img.shields.io/badge/scikit--learn-1b1d4a?style=for-the-badge&logo=scikitlearn&logoColor=f2a93b" alt="scikit-learn">
 <img src="https://img.shields.io/badge/Jupyter-1b1d4a?style=for-the-badge&logo=jupyter&logoColor=f2a93b" alt="Jupyter">
 <img src="https://img.shields.io/badge/MySQL-1b1d4a?style=for-the-badge&logo=mysql&logoColor=f2a93b" alt="MySQL">
